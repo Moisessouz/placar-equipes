@@ -1,0 +1,106 @@
+{
+  "atividades": [
+    {
+      "id": "frequencia",
+      "nome": "Frequência à Igreja Sacramental e Aulas",
+      "icone": "⛪",
+      "cor": "#2F5BFF",
+      "descricao": "Presença de cada membro da equipe nas reuniões de domingo.",
+      "pontuacao": [
+        { "chave": "presencial", "rotulo": "Presencial", "pontos": 50, "unidade": "por membro" },
+        { "chave": "online", "rotulo": "Online", "pontos": 25, "unidade": "por membro" }
+      ],
+      "bonus": [
+        { "chave": "grupo100", "rotulo": "Toda a equipe presencial", "pontos": 50, "unidade": "bônus" }
+      ]
+    },
+    {
+      "id": "testemunho",
+      "nome": "Prestar Testemunho/Discurso",
+      "icone": "🎤",
+      "cor": "#FFD23F",
+      "descricao": "Um jovem da equipe presta testemunho ou faz um discurso.",
+      "pontuacao": [
+        { "chave": "testemunho", "rotulo": "Testemunho ou discurso", "pontos": 15, "unidade": "por vez" }
+      ]
+    },
+    {
+      "id": "servico",
+      "nome": "Projeto de Serviço",
+      "icone": "🤝",
+      "cor": "#19C37D",
+      "descricao": "A equipe realiza um projeto de serviço.",
+      "pontuacao": [
+        { "chave": "projeto", "rotulo": "Projeto de serviço", "pontos": 35, "unidade": "por projeto" }
+      ]
+    },
+    {
+      "id": "resgate",
+      "nome": "Resgate de 1 Jovem",
+      "icone": "🧭",
+      "cor": "#FF5C4D",
+      "descricao": "A equipe reencontra um jovem e o convida de volta.",
+      "pontuacao": [
+        { "chave": "jovem", "rotulo": "Jovem resgatado", "pontos": 40, "unidade": "por jovem" }
+      ],
+      "observacao": "O novo jovem passa a fazer parte da equipe."
+    },
+    {
+      "id": "orm",
+      "nome": "Participação em Atividades ORM",
+      "icone": "🎯",
+      "cor": "#9B6BFF",
+      "descricao": "Participação na atividade mensal da ORM.",
+      "pontuacao": [
+        { "chave": "membro", "rotulo": "Participação", "pontos": 15, "unidade": "por membro, no mês" }
+      ]
+    },
+    {
+      "id": "templo",
+      "nome": "Frequência ao Templo",
+      "icone": "🏛️",
+      "cor": "#12B5CB",
+      "descricao": "Visitas ao templo feitas pelos membros da equipe.",
+      "pontuacao": [
+        { "chave": "visita", "rotulo": "Visita ao templo", "pontos": 40, "unidade": "por visita" }
+      ]
+    },
+    {
+      "id": "recepcao",
+      "nome": "Recepção aos Domingos",
+      "icone": "👋",
+      "cor": "#FF9F1C",
+      "descricao": "Membros da equipe recebendo as pessoas na entrada, aos domingos.",
+      "pontuacao": [
+        { "chave": "completo", "rotulo": "100% da equipe", "pontos": 100, "unidade": "no domingo" },
+        { "chave": "ate25", "rotulo": "1% a 25% da equipe", "pontos": 25, "unidade": "equipe incompleta" },
+        { "chave": "ate50", "rotulo": "26% a 50% da equipe", "pontos": 50, "unidade": "equipe incompleta" },
+        { "chave": "ate99", "rotulo": "51% a 99% da equipe", "pontos": 75, "unidade": "equipe incompleta" }
+      ],
+      "observacao": "Se a equipe não estiver completa, a pontuação depende da porcentagem de membros presentes."
+    },
+    {
+      "id": "referencia",
+      "nome": "Referência",
+      "icone": "📣",
+      "cor": "#FF7AB6",
+      "descricao": "A equipe indica alguém para conhecer a Igreja.",
+      "pontuacao": [
+        { "chave": "referencia", "rotulo": "Referência", "pontos": 45, "unidade": "por referência" }
+      ],
+      "bonus": [
+        { "chave": "batismo", "rotulo": "Batismo", "pontos": 30, "unidade": "por batismo" }
+      ]
+    },
+    {
+      "id": "forca_jovens",
+      "nome": "Meta Força dos Jovens",
+      "icone": "💪",
+      "cor": "#A3E635",
+      "descricao": "Membros da equipe que cumprem a meta Força dos Jovens.",
+      "pontuacao": [
+        { "chave": "membro", "rotulo": "Meta cumprida", "pontos": 25, "unidade": "por membro" }
+      ]
+    }
+  ]
+}

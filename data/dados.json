@@ -1,0 +1,84 @@
+{
+  "gincana": {
+    "nome": "Gincana ORM",
+    "ala": "Ala Cecília"
+  },
+  "atualizadoEm": "2026-12-28",
+  "equipes": [
+    {
+      "id": "happy-aways",
+      "nome": "Happy Aways",
+      "emoji": "😄",
+      "cor": "#FF9F1C",
+      "responsavel": "Erica Paula",
+      "participantes": [
+        {
+          "nome": "Kaillany Bruna",
+          "capitao": true
+        },
+        "Giovanna",
+        "Arthur"
+      ],
+      "meses": {
+        "2026-12": []
+      }
+    },
+    {
+      "id": "winx",
+      "nome": "Winx",
+      "emoji": "🧚",
+      "cor": "#FF5CAA",
+      "responsavel": "Moisés",
+      "participantes": [
+        "Rachel",
+        "Vitor",
+        {
+          "nome": "Miguel",
+          "capitao": true
+        },
+        "Yasmin"
+      ],
+      "meses": {
+        "2026-12": []
+      }
+    },
+    {
+      "id": "power-rangers",
+      "nome": "Power Rangers",
+      "emoji": "⚡",
+      "cor": "#E63946",
+      "responsavel": "Isis",
+      "participantes": [
+        {
+          "nome": "Kailany Sousa",
+          "capitao": true
+        },
+        "Wendel",
+        "Charles",
+        "Davi"
+      ],
+      "meses": {
+        "2026-12": []
+      }
+    },
+    {
+      "id": "harpia-harpyja",
+      "nome": "Harpia Harpyja",
+      "emoji": "🦅",
+      "cor": "#2F5BFF",
+      "responsavel": "Mírian",
+      "participantes": [
+        "Ashley",
+        {
+          "nome": "Arthur Vinicius",
+          "capitao": true
+        },
+        "Nicolas",
+        "Lázaro"
+      ],
+      "meses": {
+        "2026-12": []
+      }
+    }
+  ]
+}
