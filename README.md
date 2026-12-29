@@ -1,4 +1,7 @@
+
 # Gincana ORM: placar das equipes
+
+Projeto destinado a Gincana dos jovens de A Igreja de Jesus Cristo dos Santos dos Últimos Dias.
 
 Site estático (HTML, CSS e JavaScript puro) para o GitHub Pages. Não tem servidor nem banco de dados: o programador atualiza o arquivo `data/dados.json` toda semana e o site calcula os pontos e o ranking sozinho.
 
@@ -22,10 +25,10 @@ Os filtros ficam no endereço (`status.html?equipe=lobos&mes=2026-11`), então d
 Para testar no computador, abra um servidor local na pasta (abrir o `index.html` direto pelo arquivo não funciona, porque o navegador bloqueia a leitura do JSON):
 
 ```
-python3 -m http.server 8000
+npx serve
 ```
 
-Depois acesse `http://localhost:8000`.
+Depois acesse `http://localhost:3000`.
 
 ## Atualização semanal
 
